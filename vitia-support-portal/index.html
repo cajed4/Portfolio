@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VITIA Support Portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ribbon">Design mock-up · sample data only · <button data-go="home">Patient/Provider view</button>·<button data-go="staff">Support team view</button></div>
+
+<!-- ============ PUBLIC HEADER ============ -->
+<header class="site" id="pubHeader">
+  <div class="wrap bar">
+    <button class="logo" data-go="home" aria-label="VITIA Support home"><i>V</i>VITIA<small>Support Center</small></button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="2" y1="5" x2="18" y2="5"/><line x1="2" y1="10" x2="18" y2="10"/><line x1="2" y1="15" x2="18" y2="15"/></svg></button>
+    <nav class="main" id="mainNav" aria-label="Main">
+      <button data-go="home" data-nav="home">Help Center</button>
+      <button data-go="browse" data-nav="browse">Documentation</button>
+      <button data-go="new" data-nav="new">Submit a Ticket</button>
+      <button data-go="tickets" data-nav="tickets">My Tickets</button>
+      <button class="btn sm primary" id="openChat2" style="margin-left:8px">Ask VITIA Assistant</button>
+      <div id="acctArea" style="margin-left:8px;display:flex;align-items:center;gap:10px"></div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOME ============ -->
+<div class="view on" id="v-home">
+  <div class="hero">
+    <div class="wrap">
+      <div class="audience" role="group" aria-label="I am a">
+        <button aria-pressed="true">I'm a patient</button>
+        <button aria-pressed="false">I'm a provider / partner</button>
+      </div>
+      <h1>How can we help you today?</h1>
+      <p>Search our guides, ask the assistant, or reach the support team. No login needed to browse.</p>
+      <form class="search" role="search" id="heroSearch">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <label class="sr" for="q">Search help articles</label>
+        <input id="q" type="search" placeholder="Search e.g. “sync my glucose meter”" autocomplete="off">
+        <button class="btn accent" type="submit">Search</button>
+      </form>
+      <div class="suggest"><span>Popular:</span>
+        <button data-go="article">Pairing a device</button>
+        <button data-go="article">Reset my password</button>
+        <button data-go="article">Add a care team member</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="cards4">
+      <button class="qcard" data-go="browse"><span class="step">Step 1</span><b>Browse the guides</b><span>Step-by-step help for the app and provider portal.</span></button>
+      <button class="qcard" data-chat><span class="step">Step 2</span><b>Ask the assistant</b><span>Get an instant answer, drawn from our documentation.</span></button>
+      <button class="qcard hot" data-go="new"><span class="step">Step 3</span><b>Submit a ticket</b><span>Still stuck? Our team will get back to you.</span></button>
+      <button class="qcard" data-go="tickets"><span class="step">Track</span><b>Check ticket status</b><span>See updates on requests you've already sent.</span></button>
+    </div>
+
+    <section class="block">
+      <h2>Browse by topic</h2>
+      <div class="grid3">
+        <button class="cat" data-go="browse"><div><b>Getting started</b><span>Create your account, install the app, first-time setup.</span></div></button>
+        <button class="cat" data-go="browse"><div><b>Mobile app</b><span>Logging readings, reminders, and notifications.</span></div></button>
+        <button class="cat" data-go="browse"><div><b>Provider portal</b><span>Patient panels, alerts, and reports for care teams.</span></div></button>
+        <button class="cat" data-go="browse"><div><b>Devices &amp; syncing</b><span>Connect meters, wearables, and other devices.</span></div></button>
+        <button class="cat" data-go="browse"><div><b>Account &amp; privacy</b><span>Login, passwords, sharing, and your data.</span></div></button>
+        <button class="cat" data-go="browse"><div><b>Billing &amp; plans</b><span>Invoices, coverage questions, and plan changes.</span></div></button>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="cols2">
+        <div class="panel">
+          <h2>Popular articles</h2>
+          <ul class="list">
+            <li><button data-go="article"><b>Pairing your glucose meter with the VITIA app</b><small>Devices · 4 min</small></button></li>
+            <li><button data-go="article"><b>Resetting your password if you can't log in</b><small>Account · 2 min</small></button></li>
+            <li><button data-go="article"><b>Sharing your readings with your care team</b><small>Privacy · 3 min</small></button></li>
+            <li><button data-go="article"><b>Setting medication reminders</b><small>Mobile app · 3 min</small></button></li>
+            <li><button data-go="article"><b>Provider portal: adding a new patient</b><small>Provider · 5 min</small></button></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h2>Recently updated</h2>
+          <ul class="list">
+            <li><button data-go="article"><b>App version 4.2 release notes</b><small>Sep 24</small></button></li>
+            <li><button data-go="article"><b>Two-step verification setup</b><small>Sep 19</small></button></li>
+            <li><button data-go="article"><b>Exporting reports as PDF</b><small>Sep 12</small></button></li>
+          </ul>
+          <p class="note small" style="margin-top:16px"><b>Having a medical emergency?</b> Call your local emergency number. This portal can't provide medical advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <div><h2>Can't find what you need?</h2><p>Tell us what's going on and a VITIA support specialist will follow up by email.</p></div>
+      <button class="btn accent" data-go="new">Submit a support ticket →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ BROWSE ============ -->
+<div class="view" id="v-browse">
+  <div class="wrap">
+    <div class="crumbs"><button data-go="home">Help Center</button> › Documentation</div>
+    <div class="doc" style="grid-template-columns:240px minmax(0,1fr)">
+      <aside class="side left"><div class="sticky">
+        <h4>Topics</h4>
+        <ul>
+          <li><a href="#" class="on" data-go="browse">All articles</a></li>
+          <li><a href="#" data-go="browse">Getting started</a></li>
+          <li><a href="#" data-go="browse">Mobile app</a></li>
+          <li><a href="#" data-go="browse">Provider portal</a></li>
+          <li><a href="#" data-go="browse">Devices &amp; syncing</a></li>
+          <li><a href="#" data-go="browse">Account &amp; privacy</a></li>
+          <li><a href="#" data-go="browse">Billing &amp; plans</a></li>
+        </ul>
+      </div></aside>
+      <div>
+        <h1 style="font-size:2rem">Documentation</h1>
+        <form class="search" style="margin:0 0 20px;max-width:none" onsubmit="return false">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input style="box-shadow:none;border:1px solid var(--line);height:52px;background:var(--surface);color:var(--ink)" type="search" aria-label="Search documentation" placeholder="Search all articles">
+          <button class="btn primary" style="height:38px;top:7px" type="submit">Search</button>
+        </form>
+        <div class="chips" style="margin-bottom:18px">
+          <button aria-pressed="true">All</button><button aria-pressed="false">Patients</button><button aria-pressed="false">Providers</button><button aria-pressed="false">Newest</button>
+        </div>
+        <div class="panel"><ul class="list" id="artList"></ul></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ARTICLE ============ -->
+<div class="view" id="v-article">
+  <div class="wrap">
+    <div class="crumbs"><button data-go="home">Help Center</button> › <button data-go="browse">Devices &amp; syncing</button> › Pairing your glucose meter</div>
+    <div class="doc">
+      <aside class="side left"><div class="sticky">
+        <h4>Devices &amp; syncing</h4>
+        <ul>
+          <li><a href="#" class="on">Pairing your glucose meter</a></li>
+          <li><a href="#" data-go="article">Connecting a smartwatch</a></li>
+          <li><a href="#" data-go="article">Troubleshooting Bluetooth</a></li>
+          <li><a href="#" data-go="article">Supported devices list</a></li>
+          <li><a href="#" data-go="article">Removing a device</a></li>
+        </ul>
+        <button class="btn sm block" data-go="browse">← All topics</button>
+      </div></aside>
+
+      <article class="a">
+        <span class="tag">Devices &amp; syncing</span>
+        <h1 style="margin-top:10px">Pairing your glucose meter with the VITIA app</h1>
+        <div class="meta"><span>Updated Sep 24, 2026</span><span>4 min read</span><span>Applies to: iOS &amp; Android</span></div>
+        <p>Pairing lets your readings flow into the app automatically, so you and your care team always see the latest numbers.</p>
+        <h2 id="before">Before you start</h2>
+        <ul><li>Bluetooth is turned on for your phone.</li><li>Your meter has fresh batteries and is within 3 feet of your phone.</li><li>You're on VITIA app version 4.0 or later.</li></ul>
+        <h2 id="steps">Steps</h2>
+        <ol>
+          <li>Open the VITIA app and go to <b>Profile → Devices</b>.</li>
+          <li>Tap <b>Add a device</b>, then choose <b>Glucose meter</b>.</li>
+          <li>Hold the meter's power button for 3 seconds until the Bluetooth light blinks.</li>
+          <li>Select your meter when it appears, and confirm the 6-digit code.</li>
+        </ol>
+        <div class="note"><b>Tip:</b> If your meter doesn't appear, close the app fully and try again. Still nothing? See <a href="#" data-go="article">Troubleshooting Bluetooth</a>.</div>
+        <h2 id="faq">Frequently asked</h2>
+        <p><b>Can I pair more than one meter?</b><br>Yes, you can pair up to three devices per account.</p>
+        <div class="helpful" id="helpful">
+          <b>Was this article helpful?</b>
+          <button class="btn sm" data-vote="y">Yes</button>
+          <button class="btn sm" data-vote="n">No</button>
+          <div class="out" id="helpOut">
+            <b>Sorry this didn't solve it.</b> You can ask the assistant, or send us the details and we'll help directly.
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm primary" data-go="new">Submit a ticket</button><button class="btn sm" data-chat>Ask the assistant</button></div>
+          </div>
+        </div>
+      </article>
+
+      <aside class="side toc"><div class="sticky">
+        <h4>On this page</h4>
+        <ul><li><a href="#before">Before you start</a></li><li><a href="#steps">Steps</a></li><li><a href="#faq">Frequently asked</a></li></ul>
+        <h4>Related</h4>
+        <ul><li><a href="#" data-go="article">Sharing readings with your care team</a></li><li><a href="#" data-go="article">Supported devices list</a></li></ul>
+      </div></aside>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NEW TICKET ============ -->
+<div class="view" id="v-new">
+  <div class="wrap">
+    <div class="crumbs"><button data-go="home">Help Center</button> › Submit a ticket</div>
+    <div class="formwrap">
+      <div class="panel" id="ticketPanel">
+        <form id="ticketForm" novalidate>
+          <h1 style="font-size:1.8rem">Submit a support ticket</h1>
+          <p class="muted">Tell us what's happening. We typically reply within one business day.</p>
+          <div class="steps"><div class="on">1 · Who you are</div><div class="on">2 · What's wrong</div><div>3 · Review &amp; send</div></div>
+
+          <div class="field">
+            <label class="f">How should we identify you?</label>
+            <div class="seg" id="idType"><button type="button" aria-pressed="true" data-t="Email address">Email</button><button type="button" aria-pressed="false" data-t="Customer ID">Customer ID</button></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label class="f" for="idVal" id="idLbl">Email address</label><input id="idVal" type="text" placeholder="you@example.com" required><div class="hint">We'll send ticket updates here.</div></div>
+            <div class="field"><label class="f" for="nm">Your name</label><input id="nm" type="text" placeholder="Full name"></div>
+          </div>
+          <div class="field">
+            <label class="f">I'm using VITIA as a…</label>
+            <div class="chips" id="roleChips"><button type="button" aria-pressed="true">Patient</button><button type="button" aria-pressed="false">Caregiver</button><button type="button" aria-pressed="false">Healthcare provider</button><button type="button" aria-pressed="false">Partner organization</button></div>
+          </div>
+          <hr style="border:0;border-top:1px solid var(--line);margin:8px 0 24px">
+          <div class="row2">
+            <div class="field"><label class="f" for="cat">Category</label>
+              <select id="cat"><option value="">Select a category…</option><option>Mobile app</option><option>Provider portal</option><option>Account &amp; login</option><option>Devices &amp; syncing</option><option>Billing &amp; plans</option><option>Privacy &amp; data</option><option>Other</option></select></div>
+            <div class="field"><label class="f" for="pr">How urgent is it?</label>
+              <select id="pr"><option>Low: general question</option><option selected>Normal: something isn't working</option><option>High: I can't use VITIA at all</option></select></div>
+          </div>
+          <div class="field"><label class="f" for="subj">Subject</label><input id="subj" type="text" placeholder="Short summary, e.g. “Meter won't sync”"><div class="hint" id="subjHint">Tip: start typing and we'll suggest articles that may help right away.</div></div>
+          <div class="field"><label class="f" for="desc">Describe the problem</label><textarea id="desc" placeholder="What were you trying to do? What happened instead? Include any error message you saw."></textarea><div class="hint">Please don't include passwords or full medical details.</div></div>
+          <div class="field"><label class="f">Attachments (optional)</label><div class="drop">Drag a screenshot here, or <u>browse files</u><div class="small">PNG, JPG or PDF · up to 10 MB</div></div></div>
+          <div class="alert" id="formErr" style="display:none">Please enter your email or customer ID and choose a category.</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" type="submit">Submit ticket</button><button class="btn" type="button" data-go="home">Cancel</button></div>
+        </form>
+        <div class="success" id="ticketOk">
+          <div class="big">✓</div>
+          <h2>We've got your ticket</h2>
+          <p>Your reference number is <code>VT-10493</code></p>
+          <p class="muted">A confirmation is on its way to your email. You can check progress any time under <b>My Tickets</b>.</p>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="btn primary" data-go="tickets">Track this ticket</button><button class="btn" data-go="home">Back to Help Center</button></div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="panel deflect" style="margin-bottom:16px">
+          <h3>These might help</h3>
+          <ul class="list" id="deflectList">
+            <li><button data-go="article"><b>Pairing your glucose meter</b></button></li>
+            <li><button data-go="article"><b>Troubleshooting Bluetooth</b></button></li>
+            <li><button data-go="article"><b>Supported devices list</b></button></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>What happens next?</h3>
+          <ol class="small" style="padding-left:1.2em;margin:0">
+            <li>You'll get a confirmation with a ticket number.</li>
+            <li>A support specialist reviews and replies by email.</li>
+            <li>Track every update in <b>My Tickets</b>.</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MY TICKETS ============ -->
+<div class="view" id="v-tickets">
+  <div class="wrap">
+    <div class="crumbs"><button data-go="home">Help Center</button> › My tickets</div>
+    <h1 style="font-size:2rem">My tickets</h1>
+    <form class="panel lookup" onsubmit="return false">
+      <div class="field"><label class="f" for="lk">Email or customer ID</label><input id="lk" value="maria.alvarez@example.com"></div>
+      <button class="btn primary">View my tickets</button>
+    </form>
+    <div class="tk-layout">
+      <div>
+        <div class="chips" style="margin-bottom:14px"><button aria-pressed="true">All (3)</button><button aria-pressed="false">Open (2)</button><button aria-pressed="false">Resolved (1)</button></div>
+        <div id="custList"></div>
+        <button class="btn block" data-go="new">+ New ticket</button>
+      </div>
+      <div class="panel" id="custDetail"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LOGIN ============ -->
+<div class="view" id="v-login">
+  <div class="wrap" style="max-width:460px;padding-top:56px;padding-bottom:64px">
+    <div class="panel" style="padding:36px 32px">
+      <div style="text-align:center;margin-bottom:24px">
+        <div class="logo" style="justify-content:center;color:var(--brand);pointer-events:none"><i>V</i>VITIA</div>
+        <p class="muted" style="margin-top:8px">Log in to view and manage your support tickets.</p>
+      </div>
+      <div class="alert" id="loginErr" style="display:none">Please enter your email and password.</div>
+      <form id="loginForm" novalidate>
+        <div class="field"><label class="f" for="loginEmail">Email address</label><input id="loginEmail" type="email" autocomplete="username" placeholder="you@example.com" value="maria.alvarez@example.com"></div>
+        <div class="field">
+          <label class="f" for="loginPass">Password</label>
+          <div style="position:relative">
+            <input id="loginPass" type="password" autocomplete="current-password" placeholder="Enter your password" style="padding-right:80px">
+            <button type="button" class="btn sm" id="pwToggle" style="position:absolute;right:6px;top:6px;min-height:38px">Show</button>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin:-8px 0 20px;flex-wrap:wrap;gap:8px">
+          <label class="small" style="display:flex;align-items:center;gap:8px"><input id="loginRemember" type="checkbox" style="width:18px;height:18px"> Keep me signed in</label>
+          <button type="button" class="small" id="forgotBtn" style="border:0;background:none;color:var(--brand);text-decoration:underline;padding:0;min-height:auto;cursor:pointer">Forgot password?</button>
+        </div>
+        <div class="note small" id="forgotOut" style="display:none">If an account exists for that email, we've sent a link to reset your password.</div>
+        <button class="btn primary block" type="submit">Log in</button>
+      </form>
+      <p class="small muted" style="text-align:center;margin:20px 0 0">Don't have an account? Create one in the VITIA mobile app.</p>
+      <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+      <p class="small" style="text-align:center"><button data-go="stafflogin" style="background:none;border:0;color:var(--brand);cursor:pointer;padding:0;text-decoration:underline;font-size:inherit">Support team sign-in</button></p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ STAFF LOGIN ============ -->
+<div class="view" id="v-stafflogin">
+  <div class="staffbar"><div class="wrap bar"><button class="logo" data-go="home"><i>V</i>VITIA<small>Support Console</small></button><span class="badge">INTERNAL</span></div></div>
+  <div class="wrap" style="max-width:420px;padding-top:56px;padding-bottom:64px">
+    <div class="panel" style="padding:36px 32px">
+      <h1 style="font-size:1.5rem;text-align:center">Staff sign-in</h1>
+      <p class="muted small" style="text-align:center;margin-bottom:24px">For VITIA support team members only.</p>
+      <div class="alert" id="staffLoginErr" style="display:none">Please enter your staff ID and password.</div>
+      <form id="staffLoginForm" novalidate>
+        <div class="field"><label class="f" for="staffId">Staff ID or email</label><input id="staffId" type="text" placeholder="e.g. dana.k@vitia.example" value="dana.k@vitia.example"></div>
+        <div class="field"><label class="f" for="staffPass">Password</label><input id="staffPass" type="password" autocomplete="current-password" placeholder="Enter your password"></div>
+        <button class="btn primary block" type="submit">Sign in</button>
+      </form>
+      <p class="small" style="text-align:center;margin-top:20px"><button data-go="login" style="background:none;border:0;color:var(--brand);cursor:pointer;padding:0;text-decoration:underline;font-size:inherit">← Not staff? Patient/provider log in</button></p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ STAFF ============ -->
+<div class="view" id="v-staff">
+  <div class="staffbar">
+    <div class="wrap bar">
+      <button class="logo" data-go="staff"><i>V</i>VITIA<small>Support Console</small></button>
+      <span class="badge">INTERNAL</span>
+      <div style="margin-left:auto;display:flex;gap:10px;align-items:center" class="small">Signed in as <b id="staffName">Dana K.</b> <button class="btn sm" id="staffExit">Exit to public site</button></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat s1"><b>24</b><span>Open · unassigned 7</span></div>
+      <div class="stat s2"><b>11</b><span>In progress</span></div>
+      <div class="stat s3"><b>6</b><span>Waiting on customer</span></div>
+      <div class="stat s4"><b>18</b><span>Resolved today</span></div>
+    </div>
+    <div class="filters">
+      <input type="search" id="sq" placeholder="Search by ticket #, name, email or customer ID" aria-label="Search tickets">
+      <select id="sf" aria-label="Status"><option value="">All statuses</option><option>Open</option><option>In Progress</option><option>Waiting on Customer</option><option>Resolved</option></select>
+      <select aria-label="Category"><option>All categories</option><option>Devices &amp; syncing</option><option>Account &amp; login</option><option>Provider portal</option><option>Billing &amp; plans</option></select>
+      <select aria-label="Assignee"><option>All assignees</option><option>Me</option><option>Unassigned</option></select>
+    </div>
+    <div class="staff-grid">
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Ticket</th><th>Customer</th><th>Category</th><th>Priority</th><th>Status</th><th>Updated</th></tr></thead>
+          <tbody id="staffRows"></tbody>
+        </table>
+      </div>
+      <div class="panel" id="staffDetail"></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--ink)">VITIA</b> Support Center<br>Documentation is public. No account needed.</div>
+    <div>Mon to Fri · 8am to 6pm ET<br>support@vitia.example</div>
+    <div>Privacy · Terms · Accessibility<br><button data-go="stafflogin">Support team sign-in</button></div>
+  </div>
+</footer>
+
+<!-- ============ AI CHAT ============ -->
+<button class="fab" id="fab" aria-expanded="false" aria-controls="chat"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 4.5A2 2 0 0 1 4 2.5h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H8l-4 3.5v-3.5H4a2 2 0 0 1-2-2v-7Z" stroke-linejoin="round"/></svg> <span class="t">Ask VITIA Assistant</span></button>
+<section class="chat" id="chat" aria-label="VITIA assistant chat">
+  <header><div><b>VITIA Assistant</b><small>Answers from our help documentation</small></div><button id="chatX" aria-label="Close chat">×</button></header>
+  <div class="log" id="log">
+    <div class="bub">Hi! I can help find answers in the VITIA guides. What are you trying to do?</div>
+    <div class="bub u">My meter won't sync with the app</div>
+    <div class="bub">Let's try this: make sure Bluetooth is on and the meter is within 3 feet, then remove and re-add it under <b>Profile → Devices</b>.
+      <span class="src">Sources: <button data-go="article">Pairing your glucose meter</button><button data-go="article">Troubleshooting Bluetooth</button></span></div>
+    <div class="bub handoff">Did that solve it? If not, I can start a support ticket for you with these details filled in.
+      <span class="src"><button data-go="new">Create a ticket</button></span></div>
+  </div>
+  <div class="disc">AI can make mistakes. Not for medical advice or emergencies.</div>
+  <form id="chatForm"><input id="chatIn" placeholder="Type your question…" aria-label="Message"><button class="btn primary sm">Send</button></form>
+</section>
+
+<script src="js/dom.js"></script>
+<script src="js/data.js"></script>
+<script src="js/thread.js"></script>
+<script src="js/router.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/home-browse.js"></script>
+<script src="js/article.js"></script>
+<script src="js/ticket-form.js"></script>
+<script src="js/my-tickets.js"></script>
+<script src="js/staff-console.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>

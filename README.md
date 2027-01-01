@@ -38,7 +38,19 @@ yearly opens and ranges) and flagging sweep vs. rejection reactions at each one,
 clustering to merge repeated reactions at the same level.
 **Stack:** Pine Script v6.
 
+**[ATAS X Indicators](./atas-x-indicators)**
+Five C# indicators for the ATAS X platform that read order flow on Nasdaq futures: volume-based
+support and resistance zones, absorption and exhaustion detection, a 60-minute range forecast, and
+an interactive position sizer. Volume Pivot Zones keeps its logic in a platform-free core with 18
+unit tests.
+**Stack:** C#, .NET 10, ATAS X API, xUnit.
+
 ### Web Development
+
+**[VITIA Support Portal](./vitia-support-portal)**
+A clickable front-end mock-up of a healthcare support portal, from a Software Engineering team
+project: help center, ticket form, customer ticket view, and staff console.
+**Stack:** HTML5, CSS3, JavaScript.
 
 **[TCV Food Bank Redesign](./tcv-food-bank-redesign)**
 A front-end redesign mockup for a food bank's public website, built during a research co-op to

@@ -17,3 +17,7 @@ cmake-build-*/
 
 # Node
 node_modules/
+
+# .NET
+bin/
+obj/
