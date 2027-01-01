@@ -8,6 +8,7 @@ Custom C# indicators for the ATAS X trading platform, built for Nasdaq-100 futur
 | [Market Read](./market-read) | Reads the market top-down: regime, direction, location against value, and the levels that matter. Platform-free core with 124 checks. |
 | [Footprint Tracker](./footprint-tracker) | Marks swing highs and lows where a push was absorbed or ran out, then follows whether the price holds. |
 | [Risk Calculator](./risk-calculator) | Sizes a trade from draggable entry, stop, and target lines and a dollar risk. |
+| [Trade Ladder](./trade-ladder) | Interactive position sizer: point at a stop price and read the largest size that fits the risk limit. |
 
 ## Tech
 
