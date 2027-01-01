@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Market Read, piece 1: the data foundation. Pure logic, no ATAS references, so it can be
+       tested on any machine. Defaults to net10.0 to match the ATAS X wrapper;
+       override with -p:MarketReadTfm=net8.0 to build where only the .NET 8 SDK is installed. -->
+  <PropertyGroup>
+    <MarketReadTfm Condition="'$(MarketReadTfm)' == ''">net10.0</MarketReadTfm>
+    <TargetFramework>$(MarketReadTfm)</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>MarketRead.Core</RootNamespace>
+    <AssemblyName>MarketRead.Core</AssemblyName>
+  </PropertyGroup>
+
+</Project>

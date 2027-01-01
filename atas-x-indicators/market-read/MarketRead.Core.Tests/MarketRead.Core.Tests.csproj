@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Dependency-free console test runner (no NuGet packages needed).
+       dotnet run                 -> unit tests
+       dotnet run (with a csv path) -> unit tests + replay a 1-minute CSV through the data foundation -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <MarketReadTfm Condition="'$(MarketReadTfm)' == ''">net10.0</MarketReadTfm>
+    <TargetFramework>$(MarketReadTfm)</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MarketRead.Core\MarketRead.Core.csproj" />
+  </ItemGroup>
+
+</Project>
