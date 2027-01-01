@@ -1,4 +1,4 @@
-# Amare Johnson — Portfolio
+# Amare Johnson - Portfolio
 
 Computer Science student (University of Detroit Mercy) and builder who works across full-stack
 web development, applied AI/data work, and quantitative trading systems. This repo collects the
