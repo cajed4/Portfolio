@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- ATAS X runs on .NET 10 (Microsoft.NETCore.App + WindowsDesktop 10.0). -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <NoWarn>$(NoWarn);CA1416;CS8002</NoWarn>
+    <AssemblyName>VolumeDeltaProfile</AssemblyName>
+    <RootNamespace>CustomIndicators</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>true</AppendTargetFrameworkToOutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- Compile only VolumeDeltaProfile.cs, so backup copies in this folder never get built. -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <ATAS_BASE Condition="'$(ATAS_BASE)' == ''">C:\Program Files\ATAS X</ATAS_BASE>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="VolumeDeltaProfile.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="ATAS.Indicators"><HintPath>$(ATAS_BASE)\ATAS.Indicators.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ATAS.Types"><HintPath>$(ATAS_BASE)\ATAS.Types.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="OFT.Rendering"><HintPath>$(ATAS_BASE)\OFT.Rendering.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="OFT.Attributes"><HintPath>$(ATAS_BASE)\OFT.Attributes.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="OFT.Localization"><HintPath>$(ATAS_BASE)\OFT.Localization.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="OFT.Core"><HintPath>$(ATAS_BASE)\OFT.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Utils.Common"><HintPath>$(ATAS_BASE)\Utils.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Drawing.Common"><HintPath>$(ATAS_BASE)\System.Drawing.Common.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>

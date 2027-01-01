@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Pure logic, no ATAS references. Defaults to net10.0 to match the ATAS X wrapper;
+       override with -p:VppTfm=net8.0 to build on a machine that only has the .NET 8 SDK. -->
+  <PropertyGroup>
+    <VppTfm Condition="'$(VppTfm)' == ''">net10.0</VppTfm>
+    <TargetFramework>$(VppTfm)</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+</Project>

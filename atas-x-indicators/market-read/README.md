@@ -2,6 +2,14 @@
 
 An ATAS X indicator that reads the market top-down on a Nasdaq futures chart: what kind of market it is, which way it leans, where price sits against value, and which levels matter next.
 
+![Market Read levels on a one-minute Nasdaq futures morning](./screenshot.png)
+
+*Session opens, highs and lows, and value area levels, with matching prices merged into one label. The strip along the bottom is the regime: yellow is Unclear, gray is Chop, and an outline is Forming.*
+
+![Market Read levels on the afternoon chart](./screenshot-afternoon.png)
+
+*The afternoon, with the hourly and weekly value levels price was trading between.*
+
 ## What it does
 
 - **Regime:** labels the market Trend, Range, Chop, Unclear, or Forming from seven measures, including efficiency, value overlap, and cumulative delta. A new label must hold for three closes before it shows.
@@ -11,6 +19,15 @@ An ATAS X indicator that reads the market top-down on a Nasdaq futures chart: wh
 - **Panel and logs:** a draggable, collapsible panel, plus CSV logs for checking the reads later
 
 Display only: it never places, moves, or cancels orders.
+
+## Settings
+
+Every option in the settings window can be changed, including:
+
+- **Regime, direction, and ideas:** how many of the seven measures must agree, how long a new regime must hold, and the scores an idea needs
+- **Levels and order flow:** value area size, which levels to track, and what counts as a big trade or an imbalance
+- **Display:** show or hide the panel, idea boxes, regime strip, zones, and levels, plus font size and panel opacity
+- **Gamma and logs:** both optional
 
 ## Architecture
 

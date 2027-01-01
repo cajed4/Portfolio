@@ -2,6 +2,12 @@
 
 An ATAS X indicator for sizing a futures trade on the chart, with draggable entry, stop, and target lines and a small control panel.
 
+![A planned long trade with target, entry, and stop lines](./screenshot.png)
+
+![The Risk Calculator panel for the same trade](./screenshot-panel.png)
+
+*A planned trade, not a real one. Risking up to $300 with this stop allows 5 contracts. The account and P&L rows are turned off here.*
+
 ## Using it
 
 - **Risk $ mode:** set the dollars to risk, and it works out how many contracts fit at the current stop
@@ -15,6 +21,15 @@ An ATAS X indicator for sizing a futures trade on the chart, with draggable entr
 The dollar value per point comes from the symbol, and can be set by hand for anything it doesn't know.
 
 Calculator only: it reads the account and position but never places, changes, or cancels orders.
+
+## Settings
+
+Every option in the settings window can be changed, including:
+
+- **Account P&L, shown or hidden:** one switch shows or hides your account name, the day's P&L, and your open position on the panel
+- **Sizing:** risk per trade, contracts, the most contracts allowed, and the dollar value per point
+- **Risk limits:** the normal and maximum risk that turn the total green, amber, or red
+- **Lines and panel:** default stop and target distances, how dragging works, following a live position, and the panel's corner and size
 
 ## Build
 

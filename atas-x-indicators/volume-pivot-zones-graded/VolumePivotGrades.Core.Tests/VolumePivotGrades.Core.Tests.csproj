@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Dependency-free console test runner (no NuGet packages needed). See README.md for how to run. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <VppTfm Condition="'$(VppTfm)' == ''">net10.0</VppTfm>
+    <TargetFramework>$(VppTfm)</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VolumePivotGrades.Core\VolumePivotGrades.Core.csproj" />
+  </ItemGroup>
+
+</Project>
