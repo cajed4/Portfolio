@@ -39,9 +39,9 @@ clustering to merge repeated reactions at the same level.
 **Stack:** Pine Script v6.
 
 **[ATAS X Indicators](./atas-x-indicators)**
-Seven C# indicators for the ATAS X platform that read order flow on Nasdaq futures: a top-down market
-read, volume-based support and resistance zones, absorption and exhaustion detection, a 60-minute
-range forecast, and two position sizers. Market Read and Volume Pivot Zones keep their logic in
+Four C# indicators for the ATAS X platform that read order flow on Nasdaq futures: a top-down market
+read, volume-based support and resistance zones, absorption and exhaustion detection, and a
+position-sizing calculator. Market Read and Volume Pivot Zones keep their logic in
 platform-free cores with their own tests.
 **Stack:** C#, .NET 10, ATAS X API, xUnit.
 
