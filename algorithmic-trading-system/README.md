@@ -1,4 +1,4 @@
-# Prop Trading System — ES / NQ / GC
+# Prop Trading System — ES / NQ / GC (For testing only)
 
 A key-levels + volume trading system, built algorithmic-first with a discretionary overlay,
 targeting futures prop-firm evaluations (Topstep/Apex/TPT-style, via Tradovate/Rithmic/ProjectX)
